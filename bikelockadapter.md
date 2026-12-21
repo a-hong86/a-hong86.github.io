@@ -13,4 +13,4 @@ My bike came with a quick-release front wheel, a "feature" I have used exactly 0
 
 ## Design
 
-I intially wanted to place the bike lock inside the frame between the pedals. This setup keeps the lock mostly away from the pedals and maintains the left/right balance. However, this is also where 
+I intially wanted to place the bike lock inside the frame between the pedals. This setup keeps the lock mostly away from the pedals and maintains the left/right balance. However, this is also where my water bottle goes, so a different location would have to do.
