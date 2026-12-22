@@ -44,19 +44,3 @@ a {
 .markdown-body table td {
   border-color: #30363d;
 }
-
-table.equal-cols {
-  table-layout: fixed;
-  width: 100%;
-}
-
-table.equal-cols th,
-table.equal-cols td {
-  overflow-wrap: anywhere;
-}
-
-table.equal-cols img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
