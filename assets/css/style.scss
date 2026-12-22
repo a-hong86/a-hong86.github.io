@@ -44,19 +44,6 @@ a {
 .markdown-body table td {
   border-color: #30363d;
 }
-
-.equal-cols table {
-  table-layout: fixed;
-  width: 100%;
-}
-
-.equal-cols th,
-.equal-cols td {
-  text-align: center;
-}
-
-.equal-cols img {
-  width: 100%;
   height: auto;
   display: block;
 }
