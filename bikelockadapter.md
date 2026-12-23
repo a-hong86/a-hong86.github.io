@@ -15,4 +15,8 @@ My bike came with a quick-release front wheel, a "feature" I have used exactly 0
 
 I intially wanted to place the bike lock inside the frame between the pedals. This setup keeps the lock mostly away from the pedals and maintains the left/right balance. More importantly, it lets me utilize the water bottle mount in my design. However, my water bottle needs somewhere to go, and the space inside the frame is a bit too tight to easily slide the lock into, so a different location would have to do.
 
-I eventually decided to use the top bar of the main frame as the mount, which meant designing a piece around it from where the lock and cable can be mounted. Without access to a 3D scanner, I took a couple of rough measurements using a pair of calipers and churned out a simple CAD model. I originally planned to have a main outer shell from PETG with all mating surfaces printed from Formlabs Silicone 40A resin. 
+I eventually decided to use the top bar of the main frame as the mount, which meant designing a piece around it from where the lock and cable can be mounted. Without access to a 3D scanner, I took a couple of rough measurements using a pair of calipers and churned out a simple CAD model. I originally planned to have a main outer shell from PETG with all mating surfaces printed from Formlabs Silicone 40A resin.
+
+The choice of PETG for the shell was mainly driven by the desire for UV resistance, as the bike would be spending most of its time outside. The silicone was mainly to improve the clamping contact area that's crucial for keeping the adapter attached to the bike. However, as PETG is a somewhat flexible material, I ultimately decided to forego the silicone.
+
+The outer shell comes in two parts joined together by 4 screws, 2 on the top and 2 on the bottom.
