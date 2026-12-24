@@ -36,13 +36,14 @@ To get around this issue, I shifted the placement all the way to the front. Unfo
 
 Still, a bigger issue was that the cable clip had too small of an opening for the cable to comfortably slot in with minimal effort. I had wanted the C-shape tight so the cable does not inadvertantly slide around or fall out while riding, but since the cable is made out of steel, it cannot be compressed much, meaning the clip opening would have to be very close in size to the diameter of the cable while still keeping the cable in place.
 
-## Final Product
-I decided to print the final product out of PETG-CF filament. This was mainly because I wasn't really enjoying the look of the PETG Translucent and I also wanted to try out PETG-CF before another project of mine. The darker black definitely matches my bike. PETG-CF is stiffer than standard PETG due to the composite filling, so getting the pieces clamped together was a bit more of a challenge. The stiffer material also made the cable clip less pliable, but thankfully it still functioned.
+## Version 2
+I decided to print version 2 out of PETG-CF filament. This was mainly because I wasn't really enjoying the look of the PETG Translucent and I also wanted to try out PETG-CF before another project of mine. The darker black definitely matches my bike. PETG-CF is stiffer than standard PETG due to the composite filling, so getting the pieces clamped together was a bit more of a challenge. The stiffer material also made the cable clip less pliable, but thankfully it still functioned.
 
-——— Work In Progres Below ———
+Since the supported surfaces didn't come out clean the first time. I decided to use a PLA support interface for the final product. PLA and PETG don't bond together very well, meaning the PLA support interface should come right off. With this change, I decided to switch to a Bambu Lab H2D printer. Since this printer has two nozzles, purging filament is no longer needed between material swaps, speeding up printing and reducing waste significantly. The supports ultimately did not come off effortlessly as I had hoped, mainly due to the distance between supports and objects being automatically set to 0 in the slicer, but thankfully the supported surfaces came out extremely clean as desired.
 
-PLA support on H2D
+The TPU spacers from version 1 were being compressed significantly when fitting the two shells together, so I decided to halve the thickness and increase the infill. There wasn't really any problem with the old design, but the new design (high compressive modulus) should hold up much better under the immense clamping forces being applied.
 
-thinner tpu
+Lastly, to address the screws loosening while riding. I decided to swap to #10-32 screws, which are the UNF analog to #10-24 screws. The finer thread pitch should make them more resistant to loosening from vibrations, and I haven't had issues with them after months of riding. I guess I could've used Loctite, but I didn't have access to it at the time. 
 
-#10-32 
+## Conclusion
+Overall, I'm very happy with the bike lock adapter. It's survived about a half year of beating in various conditions outdoors and is still holding up strong. Most importantly, I'm finally able to ride around campus without having to lug my heavy bike lock and cable around in my hand, making riding both safer and more enjoyable now. The design is definitely super sleek, but I will admit the altered weight balance still catches me off guard. I'm definitely planning on doing a lot more with my bike in the future, so stay tuned.
