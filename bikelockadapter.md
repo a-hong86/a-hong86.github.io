@@ -37,3 +37,10 @@ To get around this issue, I shifted the placement all the way to the front. Unfo
 Still, a bigger issue was that the cable clip had too small of an opening for the cable to comfortably slot in with minimal effort. I had wanted the C-shape tight so the cable does not inadvertantly slide around or fall out while riding, but since the cable is made out of steel, it cannot be compressed much, meaning the clip opening would have to be very close in size to the diameter of the cable while still keeping the cable in place.
 
 ## Final Product
+I decided to print the final product out of PETG-CF filament. This was mainly because I wasn't really enjoying the look of the PETG Translucent and I also wanted to try out PETG-CF before another project of mine. The darker black definitely matches my bike. PETG-CF is stiffer than standard PETG due to the composite filling, so getting the pieces clamped together was a bit more of a challenge. The stiffer material also made the cable clip less pliable, but thankfully it still functioned.
+
+——— Work In Progres Below ———
+
+thinner tpu
+
+#10-32 
