@@ -41,6 +41,8 @@ I decided to print the final product out of PETG-CF filament. This was mainly be
 
 ——— Work In Progres Below ———
 
+PLA support on H2D
+
 thinner tpu
 
 #10-32 
