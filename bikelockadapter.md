@@ -1,8 +1,10 @@
 # Bike Lock Adapter
 **Summer 2026**
 
-| ![Picture 1](<bikelockadapter/IMG_3384.png>) | ![Picture 2](<bikelockadapter/IMG_3385.png>) |
-| --- | --- |
+<div align="center">
+  <img src="bikelockadapter/IMG_3384.png" alt="Picture 1" width="48%">
+  <img src="bikelockadapter/IMG_3385.png" alt="Picture 2" width="48%">
+</div>
 
 ---
 
@@ -26,8 +28,10 @@ The outer shell comes in two parts joined together by 4 screws, 2 on the top and
 
 Attached to the left shell is a large barrel where the adapter provided with the bike lock fits around. Around this barrel is a TPU ring so the provided adapter can securely clamp around my adapter. Attached to the right shell is a small C-shaped clip where the cable is able to snap right in. I decided to have the bike lock hanging on the left side due to the bike's gearing being on the right side. In retrospect however, having a large weight suddenly being added to one side still took a lot of time to become accustomed to.
 
-| ![Front View](<bikelockadapter/LockF.png>) | ![Rear View](<bikelockadapter/LockR.png>) |
-| --- | --- |
+<div align="center">
+  <img src="bikelockadapter/LockF.png" alt="Front View" width="48%">
+  <img src="bikelockadapter/LockR.png" alt="Rear View" width="48%">
+</div>
 
 ## Analysis & Design Improvements
 I printed out the two halves on a Bambu Lab X1E using gray/black PETG Translucent filament and standard print settings. Overall, the print went smoothly. The first thing I noticed was the supports were not great, leaving a rough and ugly texture on the part surfaces. Also, because I enabled variable height in hopes of achieving smoother curves, there was visible color banding in both pieces, where the thinner layers appeared much darker and more opaque. There is also a very obvious seam line on the barrel of the left piece, but that was fine as it would be covered up anyways.
@@ -51,7 +55,9 @@ The TPU spacers from version 1 were being compressed significantly when fitting 
 
 Lastly, to address the screws loosening while riding. I decided to swap to #10-32 screws, which are the UNF analog to #10-24 screws. The finer thread pitch should make them more resistant to loosening from vibrations, and I haven't had issues with them after months of riding. I guess I could've used Loctite, but I didn't have access to it at the time.
 
-![Finished Print](<bikelockadapter/IMG_3101.png>)
+<div align="center">
+  <img src="bikelockadapter/IMG_3101.png" alt="Finished Print" width="48%">
+</div>
 
 ## Conclusion
 Overall, I'm very happy with the bike lock adapter. It's survived about a half year of beating in various conditions outdoors and is still holding up strong. Most importantly, I'm finally able to ride around campus without having to lug my heavy bike lock and cable around in my hand, making riding both safer and more enjoyable now. The design is definitely super sleek, but I will admit the altered weight balance still catches me off guard. I'm definitely planning on doing a lot more with my bike in the future, so stay tuned.
