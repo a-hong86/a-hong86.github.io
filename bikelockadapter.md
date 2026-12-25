@@ -26,6 +26,9 @@ The outer shell comes in two parts joined together by 4 screws, 2 on the top and
 
 Attached to the left shell is a large barrel where the adapter provided with the bike lock fits around. Around this barrel is a TPU ring so the provided adapter can securely clamp around my adapter. Attached to the right shell is a small C-shaped clip where the cable is able to snap right in. I decided to have the bike lock hanging on the left side due to the bike's gearing being on the right side. In retrospect however, having a large weight suddenly being added to one side still took a lot of time to become accustomed to.
 
+| ![Front View](<bikelockadapter/LockF.png>) | ![Rear View](<bikelockadapter/LockR.png>) |
+| --- | --- |
+
 ## Analysis & Design Improvements
 I printed out the two halves on a Bambu Lab X1E using gray/black PETG Translucent filament and standard print settings. Overall, the print went smoothly. The first thing I noticed was the supports were not great, leaving a rough and ugly texture on the part surfaces. Also, because I enabled variable height in hopes of achieving smoother curves, there was visible color banding in both pieces, where the thinner layers appeared much darker and more opaque. There is also a very obvious seam line on the barrel of the left piece, but that was fine as it would be covered up anyways.
 
