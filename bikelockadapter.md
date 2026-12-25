@@ -1,9 +1,8 @@
 # Bike Lock Adapter
 **Summer 2026**
 
-| a | b |
-| --- | --- |
 | ![Picture 1](<bikelockadapter/IMG_3384.png>) | ![Picture 2](<bikelockadapter/IMG_3385.png>) |
+| --- | --- |
 
 ---
 
