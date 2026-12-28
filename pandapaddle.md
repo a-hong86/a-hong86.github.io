@@ -1,4 +1,9 @@
 # PandaPaddle
+**3D Printed Pickleball Paddle | Fall 2026**
+
+---
+
+## Introduction
 Pickleball paddles are expensive and way out of budget for people just starting out. The goal of this project is to design a 3D printable pickleball
 paddle that delivers comparable performance to leading consumer models at less than $10 in materials costs.
 
